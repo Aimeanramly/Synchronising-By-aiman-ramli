@@ -1,2 +1,2 @@
-# Synchronising-By-aiman-ramli
+# Synchronising-By-Aiman-Ramli
 For study only
