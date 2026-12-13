@@ -1,4 +1,4 @@
-# Synchronising-By-Aiman-Ramli
+
 For study only
 <!DOCTYPE html>
 <html lang="ms" class="dark">
